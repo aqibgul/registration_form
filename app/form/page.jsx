@@ -1,9 +1,11 @@
 "use client";
 import { useActionState } from "react";
 import { contactAction } from "./form.action";
+
 const FormPage = () => {
   //   const actionState = useActionState();
   //   console.log(actionState);
+
   const [state, formAction, isPending] = useActionState(contactAction, null);
   return (
     <main className="flex min-h-screen b  flex-col items-center justify-evenly p-24">
