@@ -10,7 +10,7 @@ const FormPage = () => {
       <h1 className=" text-2xl sm:text-4xl  font-bold">Registration Form</h1>
       <form
         className="flex flex-col 
-        gap-4 w-full max-w-md hover:bg-gray-100 "
+        gap-4 w-full max-w-md  "
         action={formAction}
       >
         <div className="flex flex-col">
